@@ -4,6 +4,7 @@ def generateAllBinStr(n):
     def solve(open, close):
         if open == n and close == n:
             result.append("".join(lst))
+            return 
 
         if open < n:
             lst.append("(")
